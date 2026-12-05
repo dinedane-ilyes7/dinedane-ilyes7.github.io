@@ -27,6 +27,23 @@
     setTheme(next);
     try{localStorage.setItem('ilyes-portfolio-theme',next)}catch(_){}
   });
+  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if ('IntersectionObserver' in window && typeof Element.prototype.animate === 'function') {
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        observer.unobserve(entry.target);
+        if (!motionPreference.matches) {
+          entry.target.animate(
+            [{ opacity: 0.65, translate: '0 12px' }, { opacity: 1, translate: '0 0' }],
+            { duration: 380, easing: 'cubic-bezier(.2,.7,.25,1)' }
+          );
+        }
+      }
+    }, { threshold: 0.12 });
+    cards.forEach((card) => observer.observe(card));
+  }
+
   function applyFilter(name){
     let visible=0;
     for(const card of cards){
