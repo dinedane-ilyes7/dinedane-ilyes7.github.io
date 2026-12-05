@@ -43,3 +43,44 @@
 .syntax-value{color:#f4c97b}
 .source-spacer{height:5px}
 @media(max-width:640px){.control-source{font-size:clamp(10px,2.9vw,12px)}.robot-telemetry{inset:49px 15px 35px;gap:13px}.telemetry-grid{gap:5px}.telemetry-grid>div{padding:11px 3px}.telemetry-grid b{font-size:8px}.telemetry-grid span{width:22px}}
+
+.hero-project {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: 0 24px 60px var(--shadow);
+}
+
+.hero-project img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #f1f5f4;
+}
+
+.hero-project figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 16px;
+  padding: 14px 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.hero-project figcaption a {
+  color: var(--text);
+  text-underline-offset: 3px;
+}
+
+.hero-project figcaption a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .hero-project {
+    max-width: 590px;
+  }
+}

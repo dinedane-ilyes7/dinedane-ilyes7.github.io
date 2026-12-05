@@ -49,43 +49,27 @@
   <main id="main">
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-content">
-        <div class="eyebrow"><span class="pulse" aria-hidden="true"></span> PORTFOLIO / CONTROL SYSTEMS · ROBOTICS · AI</div>
-        <p class="hero-intro">Hey, I'm <strong>Ilyes Dinedane.</strong></p>
-        <h1 id="hero-title">Engineering <em>motion.</em><br>Designing <em>intelligence.</em></h1>
-        <p class="hero-lead">A control systems engineer exploring how robots move, learn, and interact with the world — from mathematical models to real engineering systems.</p>
+        <p class="eyebrow">ILYES DINEDANE</p>
+        <h1 id="hero-title">Control systems &amp; robotics</h1>
+        <p class="hero-lead">I develop robot models, feedback controllers and embedded prototypes. I'm pursuing a master's in Mechatronics, Machine Vision &amp; AI at Université Paris-Saclay.</p>
         <div class="hero-buttons">
           <a class="button button-primary" href="#work">Explore my projects <span aria-hidden="true">↘</span></a>
           <a class="button button-secondary" href="https://www.linkedin.com/in/ilyes-dinedane/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
         </div>
         <div class="hero-meta"><span><span class="meta-symbol">✳</span> Based near Paris, France</span><span><span class="meta-symbol">↗</span> Université Paris-Saclay</span></div>
       </div>
-      <div class="hero-visual" aria-label="Illustration of a feedback-control loop from dynamics to intelligence to motion">
-        <div class="visual-grid" aria-hidden="true"></div>
-        <div class="orb orb-one" aria-hidden="true"></div>
-        <div class="orb orb-two" aria-hidden="true"></div>
-        <div class="visual-top"><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>CONTROL SYSTEM / 001</span></div>
-        <div class="system-graphic" aria-hidden="true">
-          <svg class="orbit-svg" viewBox="0 0 430 380" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="214" cy="184" r="135" stroke="currentColor" stroke-opacity=".12" stroke-dasharray="4 9"/>
-            <circle cx="214" cy="184" r="95" stroke="currentColor" stroke-opacity=".18"/>
-            <path d="M214 49 A135 135 0 0 1 348 184" stroke="#7ee2cd" stroke-width="2" stroke-linecap="round"/>
-            <path d="M214 279 A95 95 0 0 1 119 184" stroke="#8fbcf7" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="214" cy="49" r="5" fill="#7ee2cd"/><circle cx="119" cy="184" r="5" fill="#8fbcf7"/>
-            <path d="M164 183 H265 M214 134 V235" stroke="currentColor" stroke-opacity=".15"/>
-          </svg>
-          <div class="system-core"><span class="core-flare" aria-hidden="true"></span><span class="core-small">SYSTEMS</span><span class="core-title">CONTROL<br>× ROBOTICS</span><span class="core-tag">+ ARTIFICIAL INTELLIGENCE</span></div>
-          <span class="satellite satellite-top">SENSING <b>01</b></span>
-          <span class="satellite satellite-right">DECISION <b>02</b></span>
-          <span class="satellite satellite-bottom">MOTION <b>03</b></span>
-        </div>
-        <div class="visual-bottom"><span>MODEL → CONTROL → ACTUATION</span><span class="visual-live"><span class="dot-live"></span> DESIGN / BUILD / TEST</span></div>
-      </div>
+      <figure class="hero-project">
+        <img src="https://raw.githubusercontent.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/main/media/previews/cell_iso.webp"
+             alt="CAD rendering of the Delta robot, conveyor and sorting cell"
+             width="1200" height="900" fetchpriority="high">
+        <figcaption><a href="#delta-title">Delta robot sorting cell</a><span>CAD design</span></figcaption>
+      </figure>
     </section>
 
     <section class="section work-section" id="work" aria-labelledby="work-title">
       <div class="shell">
         <div class="section-heading">
-          <div><p class="section-kicker">01 / SELECTED WORK</p><h2 id="work-title">Projects that move<br><span>from idea to implementation.</span></h2></div>
+          <div><h2 id="work-title">Selected projects</h2></div>
           <p class="section-intro">A selection of engineering projects spanning robot design, embedded systems, modern control, and intelligent perception.</p>
         </div>
         <div class="project-filters" role="group" aria-label="Filter projects">
@@ -102,7 +86,7 @@
             <div class="project-copy">
               <div class="project-type"><span class="tiny-square"></span> ROBOTICS / MECHANICAL DESIGN</div>
               <h3 id="delta-title">Delta Robot <span>— Pick & Place</span></h3>
-              <p>Parametric design of a high-speed parallel robot, including inverse/forward kinematics, mechanism geometry, and a MuJoCo simulation model.</p>
+              <p>Designed a parallel robot and conveyor cell for sorting moving bottle caps. Developed forward and inverse kinematics and evaluated pick-and-place behavior in MuJoCo.</p>
               <div class="tech-tags"><span>Python</span><span>CadQuery</span><span>MuJoCo</span><span>Kinematics</span></div>
               <a class="project-link" href="https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
             </div>
@@ -126,7 +110,7 @@
             <div class="project-copy">
               <div class="project-type"><span class="tiny-square"></span> ROBOTICS / EMBEDDED SYSTEMS</div>
               <h3 id="quad-title">Quadruped Robot</h3>
-              <p>ROS 2 and Gazebo integration for a 12-joint quadruped, with joint control, servo calibration, and kinematics. Ongoing development.</p>
+              <p>Modeled a 12-joint quadruped in ROS 2 and Gazebo and calibrated servos on the physical prototype. Onboard control and physical gait integration are in development.</p>
               <div class="tech-tags"><span>ROS 2</span><span>Gazebo</span><span>Teensy</span><span>C++</span></div>
               <a class="project-link" href="https://github.com/dinedane-ilyes7/ROS2-Quadruped-Robot" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
             </div>
@@ -182,23 +166,23 @@
 
     <section class="section about-section" id="about" aria-labelledby="about-title">
       <div class="shell about-grid">
-        <div class="about-title"><p class="section-kicker">02 / THE ENGINEER</p><h2 id="about-title">Curiosity,<br>translated into<br><em>real systems.</em></h2><div class="about-decoration" aria-hidden="true"><span>↗</span><span>RESEARCH · DESIGN · BUILD</span></div></div>
+        <div class="about-title"><h2 id="about-title">About me</h2></div>
         <div class="about-content"><p class="about-big">I am a <strong>Control Systems Engineer</strong> specializing in mechatronics and robotics.</p><p>Currently studying Mechatronics, Machine Vision & AI at <strong>Université Paris-Saclay</strong>, I enjoy developing intelligent systems by bringing together <strong>control engineering, robotics, and artificial intelligence</strong>.</p><p>My projects reflect a hands-on approach: understand the dynamics, design the algorithms, and build systems that connect software to the physical world.</p><div class="education"><div><span class="education-label">CURRENT STUDIES</span><strong>Mechatronics, Machine Vision & AI</strong><span>Université Paris-Saclay · France</span></div><div><span class="education-label">BACKGROUND</span><strong>Control Systems Engineering</strong><span>IGEE · University of Boumerdes, Algeria</span></div></div></div>
       </div>
     </section>
 
     <section class="section expertise-section" id="expertise" aria-labelledby="expertise-title">
-      <div class="shell"><div class="section-heading expertise-heading"><div><p class="section-kicker">03 / AREAS OF FOCUS</p><h2 id="expertise-title">The engineering <span>toolbox.</span></h2></div><p class="section-intro">The methods and technologies behind the projects.</p></div>
+      <div class="shell"><div class="section-heading expertise-heading"><div><h2 id="expertise-title">Technical skills</h2></div><p class="section-intro">The methods and technologies behind the projects.</p></div>
         <div class="expertise-grid">
-          <article class="expertise-card"><span class="expertise-num">01</span><div class="expertise-symbol" aria-hidden="true">⌁</div><h3>Control Engineering</h3><p>Modeling, feedback, stability, optimal control, and experimental validation.</p><div class="expertise-keywords">PID · LQR/LQI · System identification · MATLAB/Simulink</div></article>
-          <article class="expertise-card"><span class="expertise-num">02</span><div class="expertise-symbol" aria-hidden="true">⟡</div><h3>Robotics & Mechatronics</h3><p>Robot modeling, kinematics, embedded control, and simulation-to-hardware workflows.</p><div class="expertise-keywords">ROS 2 · Gazebo · MuJoCo · STM32 · C/C++</div></article>
-          <article class="expertise-card"><span class="expertise-num">03</span><div class="expertise-symbol" aria-hidden="true">✳</div><h3>AI & Intelligent Systems</h3><p>Exploring how perception and intelligent algorithms extend robotic capabilities.</p><div class="expertise-keywords">Python · OpenCV · Machine learning · Robotics AI</div></article>
+          <article class="expertise-card"><div class="expertise-symbol" aria-hidden="true">⌁</div><h3>Control Engineering</h3><p>Modeling, feedback, stability, optimal control, and experimental validation.</p><div class="expertise-keywords">PID · LQR/LQI · System identification · MATLAB/Simulink</div></article>
+          <article class="expertise-card"><div class="expertise-symbol" aria-hidden="true">⟡</div><h3>Robotics & Mechatronics</h3><p>Robot modeling, kinematics, embedded control, and simulation-to-hardware workflows.</p><div class="expertise-keywords">ROS 2 · Gazebo · MuJoCo · STM32 · C/C++</div></article>
+          <article class="expertise-card"><div class="expertise-symbol" aria-hidden="true">✳</div><h3>AI & Intelligent Systems</h3><p>Exploring how perception and intelligent algorithms extend robotic capabilities.</p><div class="expertise-keywords">Python · OpenCV · Machine learning · Robotics AI</div></article>
         </div>
       </div>
     </section>
 
     <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="shell contact-inner"><p class="section-kicker">04 / LET'S CONNECT</p><h2 id="contact-title">Have something<br><em>interesting in mind?</em></h2><p>Interested in robotics, control engineering, or intelligent systems? Explore the work or connect with me.</p><div class="contact-actions"><a class="button button-primary" href="https://www.linkedin.com/in/ilyes-dinedane/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="https://github.com/dinedane-ilyes7" target="_blank" rel="noopener noreferrer">Browse GitHub <span aria-hidden="true">↗</span></a></div></div>
+      <div class="shell contact-inner"><h2 id="contact-title">Get in touch</h2><div class="contact-actions"><a class="button button-primary" href="https://www.linkedin.com/in/ilyes-dinedane/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="https://github.com/dinedane-ilyes7" target="_blank" rel="noopener noreferrer">Browse GitHub <span aria-hidden="true">↗</span></a></div></div>
     </section>
   </main>
 
