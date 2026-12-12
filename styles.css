@@ -65,15 +65,20 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .hero-project::before,
   .hero-project::after {
     content: "";
     position: absolute;
-    inset: -10px;
-    border: 1px solid var(--accent);
-    border-radius: 32px;
+    inset: -4px;
+    border: 2px solid var(--accent);
+    border-radius: 26px;
     opacity: 0;
     pointer-events: none;
-    animation: portrait-ripple 2200ms ease-out 550ms 2;
+    animation: portrait-ripple 2400ms ease-out 3;
+  }
+
+  .hero-project::after {
+    animation-delay: 400ms;
   }
 
   @keyframes portrait-ripple {
@@ -82,13 +87,13 @@
       transform: scale(1);
     }
 
-    18% {
-      opacity: .48;
+    14% {
+      opacity: .9;
     }
 
-    100% {
+    75%, 100% {
       opacity: 0;
-      transform: scale(1.035);
+      transform: scale(1.09);
     }
   }
 }
