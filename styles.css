@@ -64,37 +64,19 @@
   background: #f1f5f4;
 }
 
+.portrait-flight {
+  display: none;
+}
+
 @media (prefers-reduced-motion: no-preference) {
-  .hero-project::before,
-  .hero-project::after {
-    content: "";
+  .portrait-flight {
+    display: block;
     position: absolute;
-    inset: -4px;
-    border: 2px solid var(--accent);
-    border-radius: 26px;
-    opacity: 0;
+    inset: -14px;
+    width: calc(100% + 28px);
+    height: calc(100% + 28px);
+    color: var(--accent);
     pointer-events: none;
-    animation: portrait-ripple 2400ms ease-out 3;
-  }
-
-  .hero-project::after {
-    animation-delay: 400ms;
-  }
-
-  @keyframes portrait-ripple {
-    0% {
-      opacity: 0;
-      transform: scale(1);
-    }
-
-    14% {
-      opacity: .9;
-    }
-
-    75%, 100% {
-      opacity: 0;
-      transform: scale(1.09);
-    }
   }
 }
 
