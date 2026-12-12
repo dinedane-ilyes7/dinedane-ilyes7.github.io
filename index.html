@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=0b67ba03">
+  <link rel="stylesheet" href="styles.css?v=69c192c9">
   <script defer src="main.js"></script>
 </head>
 <body>
@@ -62,6 +62,30 @@
         <img src="https://avatars.githubusercontent.com/u/353417141?v=4&amp;s=460"
              alt="Portrait of Ilyes Dinedane"
              width="460" height="460" fetchpriority="high">
+        <svg class="portrait-flight" viewBox="0 0 360 360" overflow="visible" aria-hidden="true" focusable="false">
+          <defs>
+            <path id="portrait-orbit" d="M180 8 H320 Q352 8 352 40 V320 Q352 352 320 352 H40 Q8 352 8 320 V40 Q8 8 40 8 H180 Z"/>
+          </defs>
+          <g fill="currentColor" opacity="0">
+            <animateMotion begin=".25s" dur="7s" rotate="auto"><mpath href="#portrait-orbit"/></animateMotion>
+            <animate attributeName="opacity" begin=".25s" dur="7s" values="0;.65;.65;0" keyTimes="0;.08;.9;1"/>
+            <circle r="2.6"/>
+            <circle cx="-8" cy="1" r="1.8" opacity=".65"/>
+            <circle cx="-15" cy="-1" r="1.2" opacity=".4"/>
+          </g>
+          <g opacity="0">
+            <animateMotion dur="7s" rotate="auto"><mpath href="#portrait-orbit"/></animateMotion>
+            <animate attributeName="opacity" dur="7s" values="0;1;1;0" keyTimes="0;.07;.94;1"/>
+            <path fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"
+                  d="M5 2C-6 10-13 9-19 4S-27 0-30 4"/>
+            <path fill="currentColor" d="M-26 3l-7 4 2-7zM-9 4C-4 0 2 0 6 1l4-7 4-2 2-5 2 5 5 2 4 1-3 5-7 1-5 5 1 4-7-3-7 1-4 4-1-5z"/>
+            <path fill="currentColor" stroke="var(--surface)" stroke-width="1" stroke-linejoin="round"
+                  d="M3 3C0-7-10-15-22-17l5 8-2 4 8-1-1 6 8-2z">
+              <animateTransform attributeName="transform" type="scale" values="1 1;1 .32;1 1" dur=".46s" repeatCount="16"/>
+            </path>
+            <circle cx="19" cy="-5" r="1.25" fill="var(--surface)"/>
+          </g>
+        </svg>
       </div>
     </section>
 
