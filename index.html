@@ -103,13 +103,21 @@
 
         <div class="projects-grid" id="project-grid">
           <article class="project-card featured" data-tags="robotics" aria-labelledby="delta-title">
-            <div class="project-art art-delta"><img src="https://raw.githubusercontent.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/main/media/previews/cell_iso.webp" alt="Actual CAD design of the complete Delta Robot pick-and-place cell with conveyor and frame" loading="eager" width="1200" height="900"><span class="art-index">DELTA ROBOT · ACTUAL CAD</span></div>
+            <div class="project-art art-delta">
+              <video class="project-video" controls playsinline preload="metadata" poster="https://raw.githubusercontent.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/main/media/previews/cell_iso.webp" aria-label="Delta Robot pick-and-place simulation in MuJoCo">
+                <source src="https://raw.githubusercontent.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/main/media/delta_cell_demo.mp4" type="video/mp4">
+                <a href="https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/blob/main/media/delta_cell_demo.mp4">Watch the MuJoCo simulation demo on GitHub</a>.
+              </video>
+            </div>
             <div class="project-copy">
               <p class="project-type">Robotics · CAD and simulation</p>
               <h3 id="delta-title">Delta Robot <span>— Pick & Place</span></h3>
               <p>Designed a parallel robot and conveyor cell for sorting moving bottle caps. Developed forward and inverse kinematics and evaluated pick-and-place behavior in MuJoCo.</p>
               <div class="tech-tags"><span>Python</span><span>CadQuery</span><span>MuJoCo</span><span>Kinematics</span></div>
-              <a class="project-link" href="https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                <a class="project-quiet-link" href="https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/blob/main/media/delta_cell_demo.mp4" target="_blank" rel="noopener noreferrer">Watch simulation ↗</a>
+              </div>
             </div>
           </article>
 
@@ -181,7 +189,7 @@
             </div>
           </article>
         </div>
-        <p class="project-footnote">Visuals use real project materials where available: Delta cell CAD, the robotic-car prototype photo, and the helicopter hardware video. The Quadruped card presents the documented 12-joint ROS 2 model, and the PID–FOPID card displays controller source structure rather than invented performance plots. See repositories for implementation and validation details.</p>
+        <p class="project-footnote">Visuals use real project materials where available: the Delta cell MuJoCo simulation and CAD preview, the robotic-car prototype photo, and the helicopter hardware video. The Quadruped card presents the documented 12-joint ROS 2 model, and the PID–FOPID card displays controller source structure rather than invented performance plots. See repositories for implementation and validation details.</p>
       </div>
     </section>
 
