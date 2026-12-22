@@ -149,3 +149,20 @@
     transform: none;
   }
 }
+
+.project-preview {
+  background: #10212b;
+}
+
+.project-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 0;
+}
+
+.art-car.project-preview,
+.art-car.project-preview img {
+  background: #fff;
+}
