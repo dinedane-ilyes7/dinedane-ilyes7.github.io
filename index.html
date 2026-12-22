@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=full-diagrams">
+  <link rel="stylesheet" href="styles.css?v=car-workflow">
   <script defer src="main.js"></script>
 </head>
 <body>
@@ -159,9 +159,24 @@
           </article>
 
           <article class="project-card" data-tags="robotics ai" aria-labelledby="car-title">
-            <div class="project-art art-car project-preview">
-              <img src="assets/project-previews/robotic-car-prototype.webp" alt="Assembled four-wheel ESP32 robotic car with its battery pack and wiring" loading="lazy" width="510" height="272">
-            </div>
+            <figure class="project-art car-workflow" aria-label="Robotic car system architecture">
+              <div class="car-workflow-lane">
+                <p class="car-workflow-label">Bluetooth driving</p>
+                <ol class="car-workflow-steps" role="list">
+                  <li>Phone remote</li>
+                  <li>ESP32</li>
+                  <li>Motor driver</li>
+                </ol>
+              </div>
+              <div class="car-workflow-lane">
+                <p class="car-workflow-label">Object detection</p>
+                <ol class="car-workflow-steps" role="list">
+                  <li>Phone camera</li>
+                  <li>OpenCV</li>
+                  <li>MobileNet</li>
+                </ol>
+              </div>
+            </figure>
             <div class="project-copy">
               <p class="project-type">Machine vision · Hardware prototype</p>
               <h3 id="car-title">Robotic Car <span>— Object Detection</span></h3>
@@ -171,7 +186,7 @@
             </div>
           </article>
         </div>
-        <p class="project-footnote">The Delta and helicopter previews use frames from their simulation and hardware demos. The quadruped and motor-control diagrams are based on the published ROS 2 model and MATLAB source. The robotic-car preview uses the original prototype photo.</p>
+        <p class="project-footnote">The Delta and helicopter previews use frames from their simulation and hardware demos. The quadruped and motor-control diagrams are based on the published ROS 2 model and MATLAB source. The robotic-car diagram shows the separate Bluetooth driving and object detection workflows.</p>
       </div>
     </section>
 

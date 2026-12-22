@@ -162,11 +162,6 @@
   padding: 0;
 }
 
-.art-car.project-preview,
-.art-car.project-preview img {
-  background: #fff;
-}
-
 /* Give technical diagrams enough room to show their full image at every width. */
 .project-preview-diagram {
   display: block;
@@ -179,4 +174,58 @@
 
 .project-card:hover .project-preview-diagram img {
   transform: none;
+}
+
+.car-workflow {
+  display: grid;
+  align-content: center;
+  justify-items: stretch;
+  gap: 20px;
+  height: auto;
+  min-height: 250px;
+  margin: 0;
+  padding: clamp(14px, 3vw, 26px);
+  background: #10212b;
+}
+
+.car-workflow-label {
+  margin-bottom: 8px;
+  color: #82e6c6;
+  font: 600 13px var(--display);
+}
+
+.car-workflow-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.car-workflow-steps li {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  padding: 6px;
+  border: 1px solid #476370;
+  border-radius: 8px;
+  background: #1d3945;
+  color: #e3f4f3;
+  font-size: clamp(11px, 1.4vw, 14px);
+  line-height: 1.2;
+  text-align: center;
+}
+
+.car-workflow-steps li + li::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: calc(100% + 5px);
+  width: 5px;
+  height: 5px;
+  border-top: 1px solid #82e6c6;
+  border-right: 1px solid #82e6c6;
+  transform: translateY(-50%) rotate(45deg);
 }
