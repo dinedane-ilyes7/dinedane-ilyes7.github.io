@@ -102,62 +102,6 @@
         <p class="filter-summary" id="filter-summary" role="status" aria-live="polite" aria-atomic="true">Showing all 5 projects</p>
 
         <div class="projects-grid" id="project-grid">
-          <article class="project-card featured" data-tags="robotics" aria-labelledby="delta-title">
-            <div class="project-art art-delta">
-              <video class="project-video" controls playsinline preload="metadata" poster="assets/project-previews/delta-mujoco.webp" aria-label="Delta Robot pick-and-place simulation in MuJoCo">
-                <source src="https://raw.githubusercontent.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/main/media/delta_cell_demo.mp4" type="video/mp4">
-                <a href="https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/blob/main/media/delta_cell_demo.mp4">Watch the MuJoCo simulation demo on GitHub</a>.
-              </video>
-            </div>
-            <div class="project-copy">
-              <p class="project-type">Robotics · CAD and simulation</p>
-              <h3 id="delta-title">Delta Robot <span>— Pick & Place</span></h3>
-              <p>Designed a parallel robot and conveyor cell for sorting moving bottle caps. Developed forward and inverse kinematics and evaluated pick-and-place behavior in MuJoCo.</p>
-              <div class="tech-tags"><span>Python</span><span>CadQuery</span><span>MuJoCo</span><span>Kinematics</span></div>
-              <div class="project-links">
-                <a class="project-link" href="https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
-                <a class="project-quiet-link" href="https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/blob/main/media/delta_cell_demo.mp4" target="_blank" rel="noopener noreferrer">Watch simulation ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="robotics" aria-labelledby="quad-title">
-            <div class="project-art art-quad project-preview project-preview-diagram">
-              <img src="assets/project-previews/quadruped-illustration.webp" alt="Illustration based on the physical quadruped, showing its white body panels and black leg linkages" loading="lazy" width="960" height="640">
-            </div>
-            <div class="project-copy">
-              <p class="project-type">Robotics · Hardware in development</p>
-              <h3 id="quad-title">Quadruped Robot</h3>
-              <p>Modeled a 12-joint quadruped in ROS 2 and Gazebo and calibrated servos on the physical prototype. Onboard control and physical gait integration are in development.</p>
-              <div class="tech-tags"><span>ROS 2</span><span>Gazebo</span><span>Teensy</span><span>C++</span></div>
-              <a class="project-link" href="https://github.com/dinedane-ilyes7/ROS2-Quadruped-Robot" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="control robotics" aria-labelledby="heli-title">
-            <div class="project-art art-heli"><video class="project-video" controls playsinline preload="metadata" poster="assets/project-previews/helicopter-hardware.webp" aria-label="3-DOF helicopter real-hardware demonstration video"><source src="https://raw.githubusercontent.com/dinedane-ilyes7/3DOF-Helicopter-Control/main/media/helicopter_demo.mp4#t=29" type="video/mp4">Your browser cannot play the video. <a href="https://github.com/dinedane-ilyes7/3DOF-Helicopter-Control/blob/main/media/helicopter_demo.mp4">Watch the demonstration on GitHub</a>.</video></div>
-            <div class="project-copy">
-              <p class="project-type">Control systems · Hardware demonstration</p>
-              <h3 id="heli-title">3-DOF Helicopter</h3>
-              <p>Experimental 3-DOF helicopter with encoder feedback, STM32 motor control, system identification, and PID/LQR/LQI design. Watch the real prototype in action.</p>
-              <div class="tech-tags"><span>STM32</span><span>MATLAB</span><span>LQI</span><span>LabVIEW</span></div>
-              <div class="project-links"><a class="project-link" href="https://github.com/dinedane-ilyes7/3DOF-Helicopter-Control" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a><a class="project-quiet-link" href="https://github.com/dinedane-ilyes7/3DOF-Helicopter-Control/blob/main/media/helicopter_demo.mp4" target="_blank" rel="noopener noreferrer">Watch demo ↗</a></div>
-            </div>
-          </article>
-
-          <article class="project-card" data-tags="control" aria-labelledby="pid-title">
-            <div class="project-art art-pid project-preview project-preview-diagram">
-              <img src="assets/project-previews/pid-fopid-feedback.webp" alt="Block diagram of the MATLAB unity-feedback model with a PID or FOPID controller driving a DC motor model" loading="lazy" width="800" height="480">
-            </div>
-            <div class="project-copy">
-              <p class="project-type">Control systems · Controller design</p>
-              <h3 id="pid-title">PID & Fractional-Order PID</h3>
-              <p>DC motor speed regulation using classical and fractional-order PID, with particle swarm optimization and PLC Structured Control Language.</p>
-              <div class="tech-tags"><span>PID / FOPID</span><span>PSO</span><span>MATLAB</span><span>Siemens SCL</span></div>
-              <a class="project-link" href="https://github.com/dinedane-ilyes7/FOPID-PLC-DC-Motor-Control" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-
           <article class="project-card" data-tags="robotics ai" aria-labelledby="car-title">
             <figure class="project-art car-workflow" aria-label="Robotic car system architecture">
               <div class="car-workflow-lane">
@@ -183,6 +127,62 @@
               <p>A four-wheel ESP32 robot combining Bluetooth motion commands with smartphone-camera object detection using Python, OpenCV, and MobileNet.</p>
               <div class="tech-tags"><span>ESP32</span><span>OpenCV</span><span>MobileNet</span><span>Python</span></div>
               <a class="project-link" href="https://github.com/dinedane-ilyes7/Robotic-Car-Object-Detection" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="control" aria-labelledby="pid-title">
+            <div class="project-art art-pid project-preview project-preview-diagram">
+              <img src="assets/project-previews/pid-fopid-feedback.webp" alt="Block diagram of the MATLAB unity-feedback model with a PID or FOPID controller driving a DC motor model" loading="lazy" width="800" height="480">
+            </div>
+            <div class="project-copy">
+              <p class="project-type">Control systems · Controller design</p>
+              <h3 id="pid-title">PID & Fractional-Order PID</h3>
+              <p>DC motor speed regulation using classical and fractional-order PID, with particle swarm optimization and PLC Structured Control Language.</p>
+              <div class="tech-tags"><span>PID / FOPID</span><span>PSO</span><span>MATLAB</span><span>Siemens SCL</span></div>
+              <a class="project-link" href="https://github.com/dinedane-ilyes7/FOPID-PLC-DC-Motor-Control" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="control robotics" aria-labelledby="heli-title">
+            <div class="project-art art-heli"><video class="project-video" controls playsinline preload="metadata" poster="assets/project-previews/helicopter-hardware.webp" aria-label="3-DOF helicopter real-hardware demonstration video"><source src="https://raw.githubusercontent.com/dinedane-ilyes7/3DOF-Helicopter-Control/main/media/helicopter_demo.mp4#t=29" type="video/mp4">Your browser cannot play the video. <a href="https://github.com/dinedane-ilyes7/3DOF-Helicopter-Control/blob/main/media/helicopter_demo.mp4">Watch the demonstration on GitHub</a>.</video></div>
+            <div class="project-copy">
+              <p class="project-type">Control systems · Hardware demonstration</p>
+              <h3 id="heli-title">3-DOF Helicopter</h3>
+              <p>Experimental 3-DOF helicopter with encoder feedback, STM32 motor control, system identification, and PID/LQR/LQI design. Watch the real prototype in action.</p>
+              <div class="tech-tags"><span>STM32</span><span>MATLAB</span><span>LQI</span><span>LabVIEW</span></div>
+              <div class="project-links"><a class="project-link" href="https://github.com/dinedane-ilyes7/3DOF-Helicopter-Control" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a><a class="project-quiet-link" href="https://github.com/dinedane-ilyes7/3DOF-Helicopter-Control/blob/main/media/helicopter_demo.mp4" target="_blank" rel="noopener noreferrer">Watch demo ↗</a></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="robotics" aria-labelledby="quad-title">
+            <div class="project-art art-quad project-preview project-preview-diagram">
+              <img src="assets/project-previews/quadruped-illustration.webp" alt="Illustration based on the physical quadruped, showing its white body panels and black leg linkages" loading="lazy" width="960" height="640">
+            </div>
+            <div class="project-copy">
+              <p class="project-type">Robotics · Hardware in development</p>
+              <h3 id="quad-title">Quadruped Robot</h3>
+              <p>Modeled a 12-joint quadruped in ROS 2 and Gazebo and calibrated servos on the physical prototype. Onboard control and physical gait integration are in development.</p>
+              <div class="tech-tags"><span>ROS 2</span><span>Gazebo</span><span>Teensy</span><span>C++</span></div>
+              <a class="project-link" href="https://github.com/dinedane-ilyes7/ROS2-Quadruped-Robot" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card featured" data-tags="robotics" aria-labelledby="delta-title">
+            <div class="project-art art-delta">
+              <video class="project-video" controls playsinline preload="metadata" poster="assets/project-previews/delta-mujoco.webp" aria-label="Delta Robot pick-and-place simulation in MuJoCo">
+                <source src="https://raw.githubusercontent.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/main/media/delta_cell_demo.mp4" type="video/mp4">
+                <a href="https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/blob/main/media/delta_cell_demo.mp4">Watch the MuJoCo simulation demo on GitHub</a>.
+              </video>
+            </div>
+            <div class="project-copy">
+              <p class="project-type">Robotics · CAD and simulation</p>
+              <h3 id="delta-title">Delta Robot <span>— Pick & Place</span></h3>
+              <p>Designed a parallel robot and conveyor cell for sorting moving bottle caps. Developed forward and inverse kinematics and evaluated pick-and-place behavior in MuJoCo.</p>
+              <div class="tech-tags"><span>Python</span><span>CadQuery</span><span>MuJoCo</span><span>Kinematics</span></div>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+                <a class="project-quiet-link" href="https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place/blob/main/media/delta_cell_demo.mp4" target="_blank" rel="noopener noreferrer">Watch simulation ↗</a>
+              </div>
             </div>
           </article>
         </div>
