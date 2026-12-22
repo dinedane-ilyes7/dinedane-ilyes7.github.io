@@ -166,3 +166,17 @@
 .art-car.project-preview img {
   background: #fff;
 }
+
+/* Give technical diagrams enough room to show their full image at every width. */
+.project-preview-diagram {
+  display: block;
+  height: auto;
+}
+
+.project-preview-diagram img {
+  height: auto;
+}
+
+.project-card:hover .project-preview-diagram img {
+  transform: none;
+}
